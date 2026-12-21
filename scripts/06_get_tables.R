@@ -3,7 +3,6 @@
 # Purpose: get tablulated values shown in SI of paper
 # Author: Kayalvizhi Sadayappan
 # Date: 2026-12-21
-# Version: 1.0.2
 #
 # Inputs:
 #   - Folder: data/raw/
@@ -22,8 +21,8 @@
 #            NO3N_sites_GRQA.txt  (contains mean nitrate concentrations for all sites)
 #
 # Dependencies:
-#   - R packages: dplyr, readr, lubridate
-# Runtime: The code ran on 1 CPU with 32 GB of memory and completed in approximately 7.5 minutes.
+#   - R packages: dplyr, readr, hydroGOF
+# Runtime: The code ran on 1 CPU with 32 GB of memory and completed in approximately 5.0 minutes.
 # ---------------------------------------------------------------
 library(readr)
 library(hydroGOF)
