@@ -3,7 +3,6 @@
 # Purpose: Train the model to predict nitrate concentrations
 # Author: Kayalvizhi Sadayappan
 # Date: 2026-08-07
-# Version: 1.0.1
 #
 # Inputs:
 #   - Folder: data/raw/
