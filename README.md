@@ -53,7 +53,7 @@ The scripts were run in R (version 4.3.2) and required the following packages:
 
 <h1>Notes</h1>
 
-<p align="justify"> The data for training the models are provided in the file "BRT_train_data_7213_catchments.txt" in the folder "data/processed". The "BRT_input_data_global.txt" file contains catchment characteristics for 2895895 river segments and can be found here: https://doi.org/10.5281/zenodo.18567298. </p>
+<p align="justify"> The data for training the models are provided in the file "BRT_train_data_7213_catchments.txt" in the folder "data/processed". The "BRT_input_data_global.txt" file contains catchment characteristics for 2895895 river segments and can be found here: https://doi.org/10.5281/zenodo.18568393. </p>
 
 <h1>Citation</h1>
 <p align="justify"><sup>1</sup>H. Virro, G. Amatulli, A. Kmoch, L. Shen, E. Uuemaa, GRQA: global river water quality archive. Earth System Science Data Discussions 2021, 1-30 (2021)</p>
