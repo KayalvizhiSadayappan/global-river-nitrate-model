@@ -11,7 +11,7 @@
 #
 # Outputs:
 #   - Folder: results/
-#   - Files: BRT_mean_importance.txt, BRT_model_performance.txt,
+#   - Files: BRT_mean_importance.txt, BRT_model_performance.txt, BRT_predictions_7213sites.txt
 #   - Folder: models/
 #   - Files: trained_models.RData (contains trained models)
 #            
