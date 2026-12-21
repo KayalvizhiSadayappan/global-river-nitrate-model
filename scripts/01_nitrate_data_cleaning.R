@@ -3,7 +3,6 @@
 # Purpose: Clean GRQA water quality data and calculate long term mean nitrate per site
 # Author: Kayalvizhi Sadayappan
 # Date: 2026-08-07
-# Version: 1.0.1
 #
 # Inputs:
 #   - Folder: data/raw/GRQA/
