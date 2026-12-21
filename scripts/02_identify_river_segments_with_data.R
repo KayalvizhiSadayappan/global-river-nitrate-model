@@ -6,7 +6,6 @@
 #           between site and selected river segment should be within 5 km radius
 # Author: Kayalvizhi Sadayappan
 # Date: 2026-08-07
-# Version: 1.0.1
 #
 # Inputs:
 #   - Folder: data/raw/MERIT_Hydro/MERIT_Hydro_v07_Basins_v01/MERIT_Hydro_v07_Basins_v01/pfaf_level_01/
