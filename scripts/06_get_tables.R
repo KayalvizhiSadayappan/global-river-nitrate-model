@@ -27,6 +27,7 @@
 # ---------------------------------------------------------------
 library(readr)
 library(hydroGOF)
+library(dplyr)
 
 #function to get spearman and pearson correlation between predicted nitrate and 
 #selected features
