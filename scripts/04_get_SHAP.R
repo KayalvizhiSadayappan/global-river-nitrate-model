@@ -3,7 +3,6 @@
 # Purpose: Derive SHAP values and interaction terms for one model
 # Author: Kayalvizhi Sadayappan
 # Date: 2026-08-07
-# Version: 1.0.1
 #
 # Inputs:
 #   - Folder: data/raw/
