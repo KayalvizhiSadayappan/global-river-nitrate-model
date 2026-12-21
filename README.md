@@ -12,6 +12,7 @@
 - `data/` - Input datasets
   - `raw/` - Input data (from original databases or repositories)
   - `processed/` - Processed data created by scripts for model training and prediction (created when scripts are run)
+- `figures` - Figures are saved here (created when scripts are run)
 - `models` - Models are saved here (created when scripts are run)
 - `results` - Predicted river nitrate concentrations, model ensemble performance, importance of attributes across models, their SHAP and interaction are saved here  (created when scripts are run)
 - `scripts` - Scripts that clean raw data, trains model on it and predict nitrate concentrations
@@ -20,7 +21,9 @@
   - `03_train_BRT_model` - trains 1000 machine learning models to predict mean nitrate concentrations
   - `04_get_SHAP` - derives SHAP values and interaction between attributes for a selected machine learning model
   - `05_predict_global_nitrate` - predicts nitrate concentration in 2895895 segments in the global river network
-
+  - `06_get_tables` - get tables summarizing results from the work and used in the published paper
+  - `figures` - this folder has scripts for plotting all figures from the published paper and its supplementary file
+- `tables` - Tables are saved here (created when scripts are run)
 <h1>Requirements</h1>
 
 The scripts were run in R (version 4.3.2) and required the following packages:
